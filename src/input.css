@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --font-Nunito: "Nunito", sans-serif;
+  --font-inter: "inter", sans-serif;
+    --color-opacitycolor: rgba(127, 181, 0, 0.15); 
+}
+
